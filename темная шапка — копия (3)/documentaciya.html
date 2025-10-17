@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ООО "НПК ТрансЭт"</title>
+    <link rel="stylesheet" href="css/documentaciya.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+   <header>
+        <div class="heade">
+             <span><a href="index.html"> <img class="logo" src="img/logo_belii-01.svg" alt="transet"></a></span>
+            <nav>
+                <ul>
+                    <li class="nav-btn"><a href="katalog.html">Продукция</a></li>
+                     <li class="dropdown active">
+                    <a href="#">О компании</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="o_nas.html">О нас</a></li>
+                        <li><a href="proizvodstvo.html">Производство</a></li>
+                        <li><a href="sotrudnechestvo.html">Сотрудничество</a></li>
+                        <li><a href="vakansii.html">Вакансии</a></li>
+                    </ul>
+                </li>
+                    <li class="dropdown active">
+                    <a href="#">Услуги</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="o_nas">Гравировка</a></li>
+                        <li><a href="proizvodstvo">Металл</a></li>
+                        <li><a href="sotrudnechestvo.html">Инженерное сопровождение</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="project.html">Наши проекты</a></li>
+                    <li><a href="shop.html">Где купить?</a></li>
+                    <li><a href="documentaciya.html">Документация</a></li>
+                    <li><a href="contact.html">Контакты</a></li>   
+                </ul>
+                  
+            </nav>
+             <div class="header-search">
+                <form class="search-form">
+                    <input type="text" placeholder="Поиск по сайту..." class="search-input">
+                    <button type="submit" class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </header>
+    
+    <div class="header-bar-container">
+        <div class="header-bar">
+            <div class="container">
+                <div class="header-bar-otdel">
+                      <p> г. Санкт-Петербург, ул. Минеральная, д.13, лит. АЗ.</p>
+                    <p> Режим работы: ПН-ПТ 08:00-16:30</p>
+                    <p>Телефон: 8 (812) 447-93-63 </p> 
+                    <p> E-mail: sale2@transet-spb.ru </p> 
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <main class="container">
+        
+              <div class="breadcrumbs">
+        <a href="index.html">Главная</a> / <span>Документация</span>
+    </div>
+        <section class="documentation-section">
+            <p class="section-description">В данном разделе представлена вся необходимая документация по нашей продукции. Вы можете просмотреть файлы онлайн или скачать их для дальнейшего использования.</p>
+            <div class="documents-filter">      
+                <button class="filter-btn active" data-filter="all">Все документы</button>   
+                <button class="filter-btn" data-filter="catalogs">Каталоги</button>
+                <button class="filter-btn" data-filter="certificate">Сертификаты</button>
+                <button class="filter-btn" data-filter="manual">Заключения</button>
+                <button class="filter-btn" data-filter="specification">Технические спецификации</button>
+            </div>
+            
+            <div class="documents-grid">
+                <div class="document-card" data-category="manual">
+                    <div class="odinourov">
+                    <div class="document-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>Заключение МИНПРОМТОРГ на серию СОТ</h3>
+                 </div>
+                    <div class="document-meta">
+                        <span class="file-size">PDF, 2.4 МБ</span>
+                        <span class="file-date">15.03.2024</span>
+                    </div>
+                    <div class="document-actions">
+                        <button class="preview-btn" data-file="/assets/PDF/document/zakluchenie.pdf">
+                            <i class="fas fa-eye"></i> Предпросмотр
+                        </button>
+                        <a href="/assets/PDF/document/zakluchenie.pdf" download class="download-btn">
+                            <i class="fas fa-download"></i> Скачать
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="document-card" data-category="manual">
+                    <div class="odinourov">
+                    <div class="document-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>Заключение МИНПРОМТОРГ на серию КОНУС</h3>
+                    </div>
+                    <div class="document-meta">
+                        <span class="file-size">PDF, 5.1 МБ</span>
+                        <span class="file-date">28.02.2024</span>
+                    </div>
+                    <div class="document-actions">
+                        <button class="preview-btn" data-file="/assets/PDF/document/konus.pdf">
+                            <i class="fas fa-eye"></i> Предпросмотр
+                        </button>
+                        <a href="/assets/PDF/document/konus.pdf" download class="download-btn">
+                            <i class="fas fa-download"></i> Скачать
+                        </a>
+                    </div>
+                </div>
+                
+                   <div class="document-card" data-category="catalogs">
+                    <div class="odinourov">
+                    <div class="document-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Светильники светодиодные серии «КОНУС»</h3>
+                </div>
+                    <div class="document-meta">
+                        <span class="file-size">PDF, 5.4 МБ</span>
+                        <span class="file-date">04.08.2025</span>
+                    </div>
+                    <div class="document-actions">
+                        <button class="preview-btn" data-file="/assets/PDF/document/sertifikat_eaees_sot.pdf">
+                            <i class="fas fa-eye"></i> Предпросмотр
+                        </button>
+                        <a href="/assets/PDF/document/sertifikat_eaees_sot.pdf" download class="download-btn">
+                            <i class="fas fa-download"></i> Скачать
+                        </a>
+                    </div>
+                </div>
+
+                <div class="document-card" data-category="specification">
+                    <div class="odinourov">
+                    <div class="document-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Сертификат ЕАЭС на серию СОТ</h3>
+                </div>
+                    <div class="document-meta">
+                        <span class="file-size">PDF, 1.8 МБ</span>
+                        <span class="file-date">10.01.2024</span>
+                    </div>
+                    <div class="document-actions">
+                        <button class="preview-btn" data-file="/assets/PDF/document/sertifikat_eaees_sot.pdf">
+                            <i class="fas fa-eye"></i> Предпросмотр
+                        </button>
+                        <a href="/assets/PDF/document/sertifikat_eaees_sot.pdf" download class="download-btn">
+                            <i class="fas fa-download"></i> Скачать
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="document-card" data-category="certificate">
+                    <div class="odinourov">
+                    <div class="document-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Сертификат ЕАЭС на серию ВР</h3>
+                </div>
+                    <div class="document-meta">
+                        <span class="file-size">PDF, 3.2 МБ</span>
+                        <span class="file-date">05.04.2024</span>
+                    </div>
+                    <div class="document-actions">
+                        <button class="preview-btn" data-file="/assets/PDF/document/sertifikat_eaees_vr.pdf">
+                            <i class="fas fa-eye"></i> Предпросмотр
+                        </button>
+                        <a href="/assets/PDF/document/sertifikat_eaees_vr.pdf" download class="download-btn">
+                            <i class="fas fa-download"></i> Скачать
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="document-card" data-category="certificate">
+                    <div class="odinourov">
+                    <div class="document-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Сертификат СТ-1 на серию СОТ</h3>
+                </div>
+                    <div class="document-meta">
+                        <span class="file-size">PDF, 4.5 МБ</span>
+                        <span class="file-date">20.03.2024</span>
+                    </div>
+                    <div class="document-actions">
+                        <button class="preview-btn" data-file="/assets/PDF/document/sertifikat_st1_sot.pdf">
+                            <i class="fas fa-eye"></i> Предпросмотр
+                        </button>
+                        <a href="/assets/PDF/document/sertifikat_st1_sot.pdf" download class="download-btn">
+                            <i class="fas fa-download"></i> Скачать
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="document-card" data-category="certificate">
+                    <div class="odinourov">
+
+                    <div class="document-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Сертификат ЕАЭС на серию КОНУС</h3>
+                </div>
+                    <div class="document-meta">
+                        <span class="file-size">PDF, 2.9 МБ</span>
+                        <span class="file-date">12.02.2024</span>
+                    </div>
+                    <div class="document-actions">
+                        <button class="preview-btn" data-file="/assets/PDF/document/sertifikat_eaees_konus.pdf">
+                            <i class="fas fa-eye"></i> Предпросмотр
+                        </button>
+                        <a href="/assets/PDF/document/sertifikat_eaees_konus.pdf" download class="download-btn">
+                            <i class="fas fa-download"></i> Скачать
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Модальное окно для предпросмотра -->
+        <div id="previewModal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div class="modal-header">
+                    <h2 id="modalTitle">Предпросмотр документа</h2>
+                </div>
+                <div class="modal-body">
+                    <div class="pdf-preview">
+                        <div class="pdf-controls">
+                            <button id="prevPage"><i class="fas fa-chevron-left"></i></button>
+                            <span>Страница: <span id="pageNum">1</span> / <span id="pageCount">1</span></span>
+                            <button id="nextPage"><i class="fas fa-chevron-right"></i></button>
+                            <button id="zoomIn"><i class="fas fa-search-plus"></i></button>
+                            <button id="zoomOut"><i class="fas fa-search-minus"></i></button>
+                        </div>
+                        <div class="pdf-viewport">
+                            <canvas id="pdfCanvas"></canvas>
+                        </div>
+                        <div class="pdf-loading">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            <p>Загрузка документа...</p>
+                        </div>
+                    </div>
+                    <div class="preview-actions">
+                        <a href="#" id="modalDownload" class="download-btn">
+                            <i class="fas fa-download"></i> Скачать документ
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>О компании</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Наше производство</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Документация</a></li>
+                        <li><a href="#">Отзывы</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Продукция</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Промышленные светильники</a></li>
+                        <li><a href="#">Офисные светильники</a></li>
+                        <li><a href="#">Уличное освещение</a></li>
+                        <li><a href="#">Специальные решения</a></li>
+                        <li><a href="#">Архитектурная подсветка</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> г. Санкт-Петербург, ул. Минеральная, д.13, лит. АЗ</p>
+                        <p><i class="fas fa-phone"></i> 8 (812) 447-93-63</p>
+                        <p><i class="fas fa-envelope"></i> sale2@transet-spb.ru</p>
+                        <p><i class="fas fa-clock"></i> Пн-Пт: 8:00 - 16:30</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Будьте в курсе выгодных предложений</h3>
+                <form class="footer-subscribe-form" id="footerSubscribeForm">
+                    <input type="email" name="email" placeholder="Ваш e-mail" required>
+                    <button type="submit" title="Подписаться">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 ООО "НПК ТрансЭт". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script>
+        // PDF просмотрщик
+        let pdfDoc = null;
+        let pageNum = 1;
+        let pageRendering = false;
+        let pageNumPending = null;
+        let scale = 1.2; // Уменьшил начальный масштаб для лучшего отображения
+        const canvas = document.getElementById('pdfCanvas');
+        const ctx = canvas.getContext('2d');
+
+        function renderPage(num) {
+            pageRendering = true;
+            
+            document.querySelector('.pdf-loading').style.display = 'flex';
+            
+            pdfDoc.getPage(num).then(function(page) {
+                const viewport = page.getViewport({ scale: scale });
+                canvas.height = viewport.height;
+                canvas.width = viewport.width;
+                
+                const renderContext = {
+                    canvasContext: ctx,
+                    viewport: viewport
+                };
+                
+                const renderTask = page.render(renderContext);
+                
+                renderTask.promise.then(function() {
+                    pageRendering = false;
+                    document.querySelector('.pdf-loading').style.display = 'none';
+                    
+                    if (pageNumPending !== null) {
+                        renderPage(pageNumPending);
+                        pageNumPending = null;
+                    }
+                    
+                    document.getElementById('pageNum').textContent = num;
+                });
+            });
+            
+            document.getElementById('pageCount').textContent = pdfDoc.numPages;
+        }
+
+        function queueRenderPage(num) {
+            if (pageRendering) {
+                pageNumPending = num;
+            } else {
+                renderPage(num);
+            }
+        }
+
+        function onPrevPage() {
+            if (pageNum <= 1) return;
+            pageNum--;
+            queueRenderPage(pageNum);
+        }
+
+        function onNextPage() {
+            if (pageNum >= pdfDoc.numPages) return;
+            pageNum++;
+            queueRenderPage(pageNum);
+        }
+
+        function onZoomIn() {
+            scale += 0.2;
+            queueRenderPage(pageNum);
+        }
+
+        function onZoomOut() {
+            if (scale <= 0.5) return;
+            scale -= 0.2;
+            queueRenderPage(pageNum);
+        }
+
+        // Загрузка PDF файла
+        function loadPdf(url) {
+            pdfjsLib.getDocument(url).promise.then(function(pdfDoc_) {
+                pdfDoc = pdfDoc_;
+                pageNum = 1;
+                renderPage(pageNum);
+            }).catch(function(error) {
+                console.error('Ошибка загрузки PDF:', error);
+                document.querySelector('.pdf-loading').innerHTML = 
+                    '<p>Ошибка загрузки документа</p>';
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // Обработчики для кнопок управления PDF
+            document.getElementById('prevPage').addEventListener('click', onPrevPage);
+            document.getElementById('nextPage').addEventListener('click', onNextPage);
+            document.getElementById('zoomIn').addEventListener('click', onZoomIn);
+            document.getElementById('zoomOut').addEventListener('click', onZoomOut);
+
+            // Функционал фильтрации документов
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const documentCards = document.querySelectorAll('.document-card');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    button.classList.add('active');
+                    
+                    const filter = button.getAttribute('data-filter');
+                    
+                    documentCards.forEach(card => {
+                        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                            card.style.display = 'block';
+                            setTimeout(() => {
+                                card.style.opacity = '1';
+                                card.style.transform = 'translateY(0)';
+                            }, 10);
+                        } else {
+                            card.style.opacity = '0';
+                            card.style.transform = 'translateY(20px)';
+                            setTimeout(() => {
+                                card.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+            
+            // Функционал модального окна предпросмотра
+            const modal = document.getElementById('previewModal');
+            const previewButtons = document.querySelectorAll('.preview-btn');
+            const closeModal = document.querySelector('.close-modal');
+            const modalTitle = document.getElementById('modalTitle');
+            const modalDownload = document.getElementById('modalDownload');
+            
+            previewButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const fileUrl = button.getAttribute('data-file');
+                    const fileName = fileUrl.split('/').pop();
+                    modalTitle.textContent = `Предпросмотр: ${fileName}`;
+                    modalDownload.href = fileUrl;
+                    modalDownload.download = fileName;
+                    modal.style.display = 'block';
+                    
+                    // Загрузка PDF
+                    loadPdf(fileUrl);
+                });
+            });
+            
+            closeModal.addEventListener('click', () => {
+                modal.style.display = 'none';
+                pdfDoc = null;
+            });
+            
+            window.addEventListener('click', (event) => {
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                    pdfDoc = null;
+                }
+            });
+            
+            // Кнопка "Наверх"
+            const scrollTopBtn = document.getElementById('scrollTop');
+            
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    scrollTopBtn.classList.add('active');
+                } else {
+                    scrollTopBtn.classList.remove('active');
+                }
+            });
+            
+            scrollTopBtn.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+    
+   <script>
+    (function() {
+        emailjs.init("PyOYWotr1o1F5Ex82");
+    })();
+
+    document.getElementById('footerSubscribeForm').addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        const userEmail = this.querySelector('input[name="email"]').value;
+
+        const templateParams = {
+            email: userEmail,
+            to_name: 'Администратор'
+        };
+
+        emailjs.send('service_56ypo9l', 'template_ja2jp68', templateParams)
+            .then(function(response) {
+                console.log('SUCCESS!', response.status, response.text);
+                alert('Спасибо за подписку! Мы будем держать вас в курсе.');
+                document.getElementById('footerSubscribeForm').reset();
+            }, function(error) {
+                console.log('FAILED...', error);
+                alert('Что-то пошло не так. Попробуйте еще раз позже.');
+            });
+    });
+</script>
+</body>
+</html>

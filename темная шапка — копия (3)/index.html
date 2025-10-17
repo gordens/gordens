@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ООО "НПК ТрансЭт"</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+  <header>
+        <div class="heade">
+            <span>
+                <a href="index.html">
+                    <img class="logo" src="img/logo_belii-01.svg" alt="transet">
+                </a>
+            </span>
+            
+            <!-- Кнопка мобильного меню -->
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <!-- Основная навигация для десктопов -->
+            <nav>
+                <ul>
+                    <li class="nav-btn"><a href="katalog.html">Продукция</a></li>
+                    <li class="dropdown active">
+                        <a href="#">О компании</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="o_nas.html">О нас</a></li>
+                            <li><a href="proizvodstvo.html">Производство</a></li>
+                            <li><a href="sotrudnechestvo.html">Сотрудничество</a></li>
+                            <li><a href="vakansii.html">Вакансии</a></li>
+                        </ul>
+                    </li>           
+                    <li class="dropdown active">
+                        <a href="#">Услуги</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="o_nas.html">Гравировка</a></li>
+                            <li><a href="proizvodstvo">Металл</a></li>
+                            <li><a href="sotrudnechestvo.html">Инженерное сопровождение</a></li>
+                        </ul>
+                    </li> 
+                    <li><a href="project.html">Наши проекты</a></li>
+                    <li><a href="shop.html">Где купить?</a></li>
+                    <li><a href="documentaciya.html">Документация</a></li>
+                    <li><a href="contact.html">Контакты</a></li>   
+                </ul>               
+            </nav>
+            
+            <div class="header-search">
+                <form class="search-form">
+                    <input type="text" placeholder="Поиск по сайту..." class="search-input">
+                    <button type="submit" class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </header> 
+    <div class="header-bar-container">
+        <div class="header-bar">
+            <div class="container">
+                <div class="header-bar-otdel">
+                    <p>г. Санкт-Петербург, ул. Минеральная, д.13, лит. АЗ.</p>
+                    <p>Режим работы: ПН-ПТ 08:00-16:30</p>
+                    <p>Телефон: 8 (812) 447-93-63</p> 
+                    <p>E-mail: sale2@transet-spb.ru</p> 
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Мобильное меню -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <a href="index.html">
+                <img class="logo" src="img/logo_belii-01.svg" alt="transet" style="width: 120px;">
+            </a>
+            <button class="mobile-menu-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <nav class="mobile-nav">
+            <ul>
+                <li><a href="katalog.html">Продукция</a></li>
+                <li class="mobile-dropdown">
+                    <a href="#">О компании</a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="o_nas">О нас</a></li>
+                        <li><a href="proizvodstvo">Производство</a></li>
+                        <li><a href="sotrudnechestvo.html">Сотрудничество</a></li>
+                        <li><a href="vakansii.html">Вакансии</a></li>
+                    </ul>
+                </li>           
+                <li class="mobile-dropdown">
+                    <a href="#">Услуги</a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="o_nas">Гравировка</a></li>
+                        <li><a href="proizvodstvo">Металл</a></li>
+                        <li><a href="sotrudnechestvo.html">Инженерное сопровождение</a></li>
+                    </ul>
+                </li> 
+                <li><a href="project.html">Наши проекты</a></li>
+                <li><a href="shop.html">Где купить?</a></li>
+                <li><a href="documentaciya.html">Документация</a></li>
+                <li><a href="contact.html">Контакты</a></li>   
+            </ul>
+        </nav>
+    </div>
+    <div class="hero-slider">
+            <!-- Слайд 1 -->
+            <div class="hero-slide active" style="background-image: url('/img/slider/slide1.png');">
+                <div class="hero-content">
+                    <div class="container">
+                        <div class="hero--info">
+                            <h1>Научно-производственная компания ТрансЭТ</h1>
+                            <p>Инновационные решения для промышленности и транспорта. Высокое качество и надежность.
+                                (баннер ТрансЭТа)
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>        
+            <!-- Слайд 2 -->
+            <div class="hero-slide" style="background-image: url('/img/slider/slide2.png');">
+                <div class="hero-content">
+                    <div class="container">
+                        <div class="hero--info">
+                            <h1>Профессиональное оборудование</h1>
+                            <p>Широкий ассортимент промышленного оборудования для различных отраслей.</p>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <button class="hero-btn">Перейти к товару</button>
+                        <button class="hero-btn btn-contact">Связаться для заказа</button>
+                    </div>
+                </div>
+            </div>      
+            <!-- Слайд 3 -->
+            <div class="hero-slide" style="background-image: url('/img/slider/slide3.png');">
+                <div class="hero-content">
+                    <div class="container">
+                        <div class="hero--info">
+                            <h1>Техническая поддержка 24/7</h1>
+                            <p>Квалифицированные специалисты всегда готовы помочь с выбором и обслуживанием.</p>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <button class="hero-btn">Перейти к товару</button>
+                        <button class="hero-btn btn-contact">Связаться для заказа</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="slider-nav">
+                <div class="slider-dot active" data-slide="0"></div>
+                <div class="slider-dot" data-slide="1"></div>
+                <div class="slider-dot" data-slide="2"></div>
+            </div>
+        </div>
+    <main class="container">
+        
+           <div class="section-header">
+            <h1 class="section-title">Будьте в курсе последних новостей</h1>
+        </div>
+        <div class="block__card">
+            <div class="news-card">
+    <div class="news-card-img">
+        <img src="/img/novosti/cartochki_novostni/160.png" alt="Фото новости">
+        <div class="news-card-date">15 октября 2025&nbsp;г.</div>
+    </div>
+    <div class="news-card-body">
+        <div class="news-card-title">Заголовок новости</div>
+        <div class="news-card-desc">
+            Краткое описание. Привлекательное и лаконичное, с призывом узнать больше.
+        </div>
+        <a href="#" class="news-card-link">
+            Подробнее
+            <span class="arrow"></span>
+        </a>
+    </div>
+</div>
+<div class="news-card">
+    <div class="news-card-img">
+        <img src="/img/novosti/cartochki_novostni/160.png" alt="Фото новости">
+        <div class="news-card-date">15 октября 2025&nbsp;г.</div>
+    </div>
+    <div class="news-card-body">
+        <div class="news-card-title">Заголовок новости</div>
+        <div class="news-card-desc">
+            Краткое описание. Привлекательное и лаконичное, с призывом узнать больше.
+        </div>
+        <a href="#" class="news-card-link">
+            Подробнее
+            <span class="arrow"></span>
+        </a>
+    </div>
+</div>
+<div class="news-card">
+    <div class="news-card-img">
+        <img src="/img/novosti/cartochki_novostni/160.png" alt="Фото новости">
+        <div class="news-card-date">15 октября 2025&nbsp;г.</div>
+    </div>
+    <div class="news-card-body">
+        <div class="news-card-title">Заголовок новости</div>
+        <div class="news-card-desc">
+            Краткое описание. Привлекательное и лаконичное, с призывом узнать больше.
+        </div>
+        <a href="#" class="news-card-link">
+            Подробнее
+            <span class="arrow"></span>
+        </a>
+    </div>
+</div>
+    <div class="news-card">
+    <div class="news-card-img">
+        <img src="/img/novosti/cartochki_novostni/160.png" alt="Фото новости">
+        <div class="news-card-date">15 октября 2025&nbsp;г.</div>
+    </div>
+    <div class="news-card-body">
+        <div class="news-card-title">Заголовок новости</div>
+        <div class="news-card-desc">
+            Краткое описание. Привлекательное и лаконичное, с призывом узнать больше.
+        </div>
+        <a href="#" class="news-card-link">
+            Подробнее
+            <span class="arrow"></span>
+        </a>
+    </div>
+</div>
+</div>
+
+    </main>
+
+
+
+        <section class="features">
+            
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Наши преимущества</h2>
+                <div class="features-grid">
+                    <div class="feature-item animate-on-scroll">
+                        <div class="feature-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3 class="feature-title">Собственное производство</h3>
+                        <p class="feature-desc">Полный контроль качества на всех этапах производства</p>
+                    </div>
+                    
+                    <div class="feature-item animate-on-scroll">
+                        <div class="feature-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3 class="feature-title">Инновационные решения</h3>
+                        <p class="feature-desc">Используем передовые технологии в разработке продукции</p>
+                    </div>
+                    
+                    <div class="feature-item animate-on-scroll">
+                        <div class="feature-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 class="feature-title">Сертифицированная продукция</h3>
+                        <p class="feature-desc">Вся продукция соответствует стандартам качества и безопасности</p>
+                    </div>   
+                    <div class="feature-item animate-on-scroll">
+                        <div class="feature-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 class="feature-title">Техническая поддержка</h3>
+                        <p class="feature-desc">Квалифицированные специалисты всегда готовы помочь</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--<dl class="about__stats">
+            <div class="about__stats-item animate-on-scroll">
+                <dt>Светильники в реестре минпромторга</dt>
+                <dd>Наши светодиодные светильники "Конус" включены в реестр МинПромТорга</dd>
+            </div>
+            <div class="about__stats-item animate-on-scroll">
+                <dt>Российское производство</dt>
+                <dd>Предприятие находится в российском городе Санкт-Петербург</dd>
+            </div>
+            <div class="about__stats-item animate-on-scroll">
+                <dt>Работаем 25 лет</dt>
+                <dd>С 2000 года разрабатываем и производим светотехническую продукцию.</dd>
+            </div>
+            <div class="about__stats-item animate-on-scroll">
+                <dt>Современное конвеерное производство</dt>
+                <dd>Предприятие оснащено современным оборудованием для производства</dd>
+            </div>
+        </dl>-->
+        <main class="container">
+            <section class="products">
+                <div>
+        <p class="about__progress-text"><span>Научно-производственная компания «Трансэт»</span> — это современный российский производитель профессиональной светотехники, 
+            предлагающий полный цикл создания освещения: от проектирования до поставки готовых решений. Компания специализируется 
+            на разработке и серийном производстве надежных и энергоэффективных светодиодных светильников.</p>
+</div>
+        <div class="about__progress-box">
+            <img class="about__progress-img animate-on-scroll" src="/img/reestr.png" alt="transet_o_nas">
+            <div class="about__progress-tablebox">
+                <p class="about__progress-boxtext"> Освещение для самых разных задач: от мощного освещения промышленных цехов и складов до комфортных решений для офисов, фитнес-центров, торговых залов и надежной уличной подсветки </p>
+                <dl class="about__progress-table">
+                    <div class="about__progress-item animate-on-scroll">
+                        <dt>Качество и надежность</dt>
+                        <dd> собственное производство и строгий контроль на всех этапах</dd>
+                    </div>
+                    <div class="about__progress-item animate-on-scroll">
+                        <dt>Профессиональные консультации</dt>
+                        <dd> помощь в подборе товара</dd>
+                    </div>
+                    <div class="about__progress-item animate-on-scroll">
+                        <dt>Соответствие стандартам</dt>
+                        <dd>продукция сертифицирована и соответствует требованиям РФ</dd>
+                    </div>
+                    <div class="about__progress-item animate-on-scroll">
+                        <dt>Энергоэффективность</dt>
+                        <dd>технологии позволяют значительно экономить на электроэнергии</dd>
+                    </div>
+                    <div class="about__progress-item animate-on-scroll">
+                        <dt>Индивидуальный подход</dt>
+                        <dd>возможность разработки нестандартных решений</dd>
+                    </div>
+                    <div class="about__progress-item animate-on-scroll">
+                        <dt>Конкурентные цены</dt>
+                        <dd> оптимальное соотношение цены и качества</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+        </section>
+        <section class="products">
+            <div class="container-big">
+                <h2 class="section-title animate-on-scroll">Наша продукция</h2>
+                <div class="products-grid">
+                    <div class="product-card animate-on-scroll">
+                        <div class="product-img">
+                            <img src="/img/cartochki/industrial.jpg" alt="Промышленные светильники">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Промышленные светильники</h3>
+                            <p class="product-desc">Надежное освещение для производственных помещений, цехов и складов</p>
+                            <a href="#" class="product-btn">Подробнее</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card animate-on-scroll">
+                        <div class="product-img">
+                            <img src="/img/cartochki/office.jpg" alt="Офисные светильники">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Светодиодные источники питания</h3>
+                            <p class="product-desc">Стабильная работа ваших светодиодов на годы вперед</p>
+                            <a href="#" class="product-btn">Подробнее</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card animate-on-scroll">
+                        <div class="product-img">
+                            <img src="/img/cartochki/street.jpg" alt="Уличное освещение">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Уличное освещение</h3>
+                            <p class="product-desc">Надежные решения для освещения улиц, парков и территорий</p>
+                            <a href="#" class="product-btn">Подробнее</a>
+                        </div>
+                    </div>
+                       <div class="product-card animate-on-scroll">
+                        <div class="product-img">
+                            <img src="/img/cartochki/street.jpg" alt="Уличное освещение">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Блоки питания промышленной автоматики</h3>
+                            <p class="product-desc">Надежные решения для освещения улиц, парков и территорий</p>
+                            <a href="#" class="product-btn">Подробнее</a>
+                        </div>
+                    </div>
+                    
+                       
+                </div>
+            </div>
+        </section>
+      
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>О компании</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Наше производство</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Документация</a></li>
+                        <li><a href="#">Отзывы</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Продукция</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Промышленные светильники</a></li>
+                        <li><a href="#">Офисные светильники</a></li>
+                        <li><a href="#">Уличное освещение</a></li>
+                        <li><a href="#">Специальные решения</a></li>
+                        <li><a href="#">Архитектурная подсветка</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> г. Санкт-Петербург, ул. Минеральная, д.13, лит. АЗ</p>
+                        <p><i class="fas fa-phone"></i> 8 (812) 447-93-63</p>
+                        <p><i class="fas fa-envelope"></i> sale2@transet-spb.ru</p>
+                        <p><i class="fas fa-clock"></i> Пн-Пт: 8:00 - 16:30</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Будьте в курсе выгодных предложений</h3>
+                <form class="footer-subscribe-form" id="footerSubscribeForm">
+                    <input type="email" name="email" placeholder="Ваш e-mail" required>
+                    <button type="submit" title="Подписаться">
+                        <i class="fas fa-paper-plane"></i> <!-- Иконка самолетика -->
+                    </button>
+                </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 ООО "НПК ТрансЭт". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const slides = document.querySelectorAll('.hero-slide');
+            const dots = document.querySelectorAll('.slider-dot');
+            let currentSlide = 0;
+            
+            // Функция для показа слайда
+            function showSlide(n) {
+                slides.forEach(slide => slide.classList.remove('active'));
+                dots.forEach(dot => dot.classList.remove('active'));
+                
+                currentSlide = (n + slides.length) % slides.length;
+                
+                slides[currentSlide].classList.add('active');
+                dots[currentSlide].classList.add('active');
+            }
+            
+            // Автопереключение слайдов
+            function startSlider() {
+                setInterval(() => {
+                    showSlide(currentSlide + 1);
+                }, 5000);
+            }
+            
+            // Обработчики для точек навигации
+            dots.forEach(dot => {
+                dot.addEventListener('click', function() {
+                    const slideIndex = parseInt(this.getAttribute('data-slide'));
+                    showSlide(slideIndex);
+                });
+            });
+            
+            // Запуск слайдера
+            startSlider();
+            
+            // Кнопка "Наверх"
+            const scrollTopBtn = document.getElementById('scrollTop');
+            
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    scrollTopBtn.classList.add('active');
+                } else {
+                    scrollTopBtn.classList.remove('active');
+                }
+            });
+            
+            scrollTopBtn.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+            
+            // Анимация при скролле
+            const animatedElements = document.querySelectorAll('.animate-on-scroll');
+            
+            function checkScroll() {
+                animatedElements.forEach(element => {
+                    const elementPosition = element.getBoundingClientRect().top;
+                    const screenPosition = window.innerHeight / 1.3;
+                    
+                    if (elementPosition < screenPosition) {
+                        element.classList.add('animated');
+                    }
+                });
+            }
+            
+            window.addEventListener('scroll', checkScroll);
+            checkScroll(); // Проверить при загрузке
+        });
+    </script>
+   <script>
+    // Инициализация EmailJS с вашим Public Key
+    (function() {
+        emailjs.init("PyOYWotr1o1F5Ex82"); // Замените на ваш настоящий Public Key
+    })();
+
+    // Обработка отправки формы
+    document.getElementById('footerSubscribeForm').addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        // Получаем email из формы
+        const userEmail = this.querySelector('input[name="email"]').value;
+
+        // Параметры для отправки
+        const templateParams = {
+            email: userEmail,
+            to_name: 'Администратор' // Это имя будет подставлено в шаблон, если нужно
+        };
+
+        // Отправка письма через EmailJS
+        emailjs.send('service_56ypo9l', 'template_ja2jp68', templateParams)
+            .then(function(response) {
+                console.log('SUCCESS!', response.status, response.text);
+                // Сообщение об успехе для пользователя (лучше заменить на красивый pop-up)
+                alert('Спасибо за подписку! Мы будем держать вас в курсе.');
+                // Очищаем поле ввода
+                document.getElementById('footerSubscribeForm').reset();
+            }, function(error) {
+                console.log('FAILED...', error);
+                alert('Что-то пошло не так. Попробуйте еще раз позже.');
+            });
+    });
+</script>
+ <script>
+        // Добавляем интерактивность кнопкам
+        document.querySelectorAll('.read-more-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const cardTitle = this.closest('.card').querySelector('.card-title').textContent;
+                alert(`Вы хотите прочитать статью: "${cardTitle}"`);
+            });
+        });
+        
+        document.querySelector('.view-all-btn').addEventListener('click', function() {
+            alert('Загрузка всех новостей...');
+        });
+    </script>
+      <script>
+        // Открытие/закрытие мобильного меню
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.mobile-menu').style.display = 'block';
+        });
+        
+        document.querySelector('.mobile-menu-close').addEventListener('click', function() {
+            document.querySelector('.mobile-menu').style.display = 'none';
+        });
+        
+        // Раскрытие/скрытие выпадающих меню в мобильной версии
+        const mobileDropdowns = document.querySelectorAll('.mobile-dropdown > a');
+        mobileDropdowns.forEach(dropdown => {
+            dropdown.addEventListener('click', function(e) {
+                e.preventDefault();
+                const parent = this.parentElement;
+                parent.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>

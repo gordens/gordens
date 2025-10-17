@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ООО "НПК ТрансЭт"</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/sotrudnechestvo.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="heade">
+             <span><a href="index.html"> <img class="logo" src="img/logo_belii-01.svg" alt="transet"></a></span>
+            <nav>
+                <ul>
+                    <li class="nav-btn"><a href="katalog.html">Продукция</a></li>
+                     <li class="dropdown active">
+                    <a href="#">О компании</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="o_nas.html">О нас</a></li>
+                        <li><a href="proizvodstvo.html">Производство</a></li>
+                        <li><a href="sotrudnechestvo.html">Сотрудничество</a></li>
+                        <li><a href="vakansii.html">Вакансии</a></li>
+                    </ul>
+                </li>
+                    <li class="dropdown active">
+                    <a href="#">Услуги</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="o_nas.html">Гравировка</a></li>
+                        <li><a href="proizvodstvo">Металл</a></li>
+                        <li><a href="sotrudnechestvo.html">Инженерное сопровождение</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="project.html">Наши проекты</a></li>
+                    <li><a href="shop.html">Где купить?</a></li>
+                    <li><a href="documentaciya.html">Документация</a></li>
+                    <li><a href="contact.html">Контакты</a></li>   
+                </ul>
+                  
+            </nav>
+             <div class="header-search">
+                <form class="search-form">
+                    <input type="text" placeholder="Поиск по сайту..." class="search-input">
+                    <button type="submit" class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </header>
+    
+    <div class="header-bar-container">
+        <div class="header-bar">
+            <div class="container">
+                <div class="header-bar-otdel">
+                    <p> г. Санкт-Петербург, ул. Минеральная, д.13, лит. АЗ.</p>
+                    <p> Режим работы: ПН-ПТ 08:00-16:30</p>
+                    <p>Телефон: 8 (812) 447-93-63 </p> 
+                    <p> E-mail: sale2@transet-spb.ru </p> 
+                </div>
+            </div>
+        </div>
+    </div>
+    <main class="container">
+         <div class="breadcrumbs">
+        <a href="index.html">Главная</a> / <span>Сотрудничество</span>
+    </div>
+      <section class="cooperation">
+    <div class="container">
+        <p class="cooperation-subtitle">Мы открыты для взаимовыгодного партнерства с компаниями в сфере электротехники и промышленной автоматизации</p>
+        
+        <div class="cooperation-grid">
+            
+            <!-- Конец карточки -->
+            <div class="cooperation-card">
+               
+                <h3 class="card-title">Партнерам-дилерам</h3>
+                <div class="card-content">
+                    <p>Приглашаем к сотрудничеству региональных партнеров для развития дилерской сети</p>
+                    <ul>
+                        <li>Выгодные условия поставок</li>
+                        <li>Маркетинговая поддержка</li>
+                        
+                    </ul>
+                </div>
+                <button class="card-button" data-type="Партнерам-дилерам">
+                    Стать партнером
+                </button>
+            </div>
+
+            <div class="cooperation-card">
+              
+                <h3 class="card-title">Поставщикам</h3>
+                <div class="card-content">
+                    <p>..</p>
+                    <ul>
+                        <li>..</li>
+                        <li>...</li>
+                        <li>..</li>
+                    </ul>
+                </div>
+                <button class="card-button" data-type="Интеграторам">
+                    Получить условия
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Блок преимуществ -->
+        <div class="advantages">
+            <h3>Преимущества сотрудничества с нами</h3>
+            <div class="advantages-grid">
+                <div class="advantage-item">
+                    <span class="advantage-number">01</span>
+                    <h4>Опыт более 15 лет</h4>
+                    <p>Работаем на рынке электротехники с 2008 года</p>
+                </div>
+                <div class="advantage-item">
+                    <span class="advantage-number">02</span>
+                    <h4>Широкая география</h4>
+                    <p>Партнерская сеть по всей России</p>
+                </div>
+                <div class="advantage-item">
+                    <span class="advantage-number">03</span>
+                    <h4>Складская программа</h4>
+                    <p>Постоянное наличие товара на складах</p>
+                </div>
+                <div class="advantage-item">
+                    <span class="advantage-number">04</span>
+                    <h4>Техподдержка</h4>
+                    <p>Консультации инженеров и техспециалистов</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Форма обратной связи -->
+        <div class="cooperation-form">
+            <h3>Заявка на сотрудничество</h3>
+            <form id="cooperationForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="company">Компания *</label>
+                        <input type="text" id="company" name="company" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="name">Контактное лицо *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Телефон *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="type">Тип сотрудничества *</label>
+                    <select id="type" name="type" required>
+                        <option value="">Выберите вариант</option>
+                        <option value="manufacturer">Я производитель</option>
+                        <option value="dealer">Хочу стать дилером</option>
+                        <option value="integrator">Системный интегратор</option>
+                        <option value="other">Другое</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Расскажите о вашем предложении..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Отправить заявку</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>О компании</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Наше производство</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Документация</a></li>
+                        <li><a href="#">Отзывы</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Продукция</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Промышленные светильники</a></li>
+                        <li><a href="#">Офисные светильники</a></li>
+                        <li><a href="#">Уличное освещение</a></li>
+                        <li><a href="#">Специальные решения</a></li>
+                        <li><a href="#">Архитектурная подсветка</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> г. Санкт-Петербург, ул. Минеральная, д.13, лит. АЗ</p>
+                        <p><i class="fas fa-phone"></i> 8 (812) 447-93-63</p>
+                        <p><i class="fas fa-envelope"></i> sale2@transet-spb.ru</p>
+                        <p><i class="fas fa-clock"></i> Пн-Пт: 8:00 - 16:30</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Будьте в курсе выгодных предложений</h3>
+                <form class="footer-subscribe-form" id="footerSubscribeForm">
+                    <input type="email" name="email" placeholder="Ваш e-mail" required>
+                    <button type="submit" title="Подписаться">
+                        <i class="fas fa-paper-plane"></i> <!-- Иконка самолетика -->
+                    </button>
+                </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 ООО "НПК ТрансЭт". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const slides = document.querySelectorAll('.hero-slide');
+            const dots = document.querySelectorAll('.slider-dot');
+            let currentSlide = 0;
+            
+            // Функция для показа слайда
+            function showSlide(n) {
+                slides.forEach(slide => slide.classList.remove('active'));
+                dots.forEach(dot => dot.classList.remove('active'));
+                
+                currentSlide = (n + slides.length) % slides.length;
+                
+                slides[currentSlide].classList.add('active');
+                dots[currentSlide].classList.add('active');
+            }
+            
+            // Автопереключение слайдов
+            function startSlider() {
+                setInterval(() => {
+                    showSlide(currentSlide + 1);
+                }, 5000);
+            }
+            
+            // Обработчики для точек навигации
+            dots.forEach(dot => {
+                dot.addEventListener('click', function() {
+                    const slideIndex = parseInt(this.getAttribute('data-slide'));
+                    showSlide(slideIndex);
+                });
+            });
+            
+            // Запуск слайдера
+            startSlider();
+            
+            // Кнопка "Наверх"
+            const scrollTopBtn = document.getElementById('scrollTop');
+            
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    scrollTopBtn.classList.add('active');
+                } else {
+                    scrollTopBtn.classList.remove('active');
+                }
+            });
+            
+            scrollTopBtn.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+            
+            // Анимация при скролле
+            const animatedElements = document.querySelectorAll('.animate-on-scroll');
+            
+            function checkScroll() {
+                animatedElements.forEach(element => {
+                    const elementPosition = element.getBoundingClientRect().top;
+                    const screenPosition = window.innerHeight / 1.3;
+                    
+                    if (elementPosition < screenPosition) {
+                        element.classList.add('animated');
+                    }
+                });
+            }
+            
+            window.addEventListener('scroll', checkScroll);
+            checkScroll(); // Проверить при загрузке
+        });
+    </script>
+   <script>
+    // Инициализация EmailJS с вашим Public Key
+    (function() {
+        emailjs.init("PyOYWotr1o1F5Ex82"); // Замените на ваш настоящий Public Key
+    })();
+
+    // Обработка отправки формы
+    document.getElementById('footerSubscribeForm').addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        // Получаем email из формы
+        const userEmail = this.querySelector('input[name="email"]').value;
+
+        // Параметры для отправки
+        const templateParams = {
+            email: userEmail,
+            to_name: 'Администратор' // Это имя будет подставлено в шаблон, если нужно
+        };
+
+        // Отправка письма через EmailJS
+        emailjs.send('service_56ypo9l', 'template_ja2jp68', templateParams)
+            .then(function(response) {
+                console.log('SUCCESS!', response.status, response.text);
+                // Сообщение об успехе для пользователя (лучше заменить на красивый pop-up)
+                alert('Спасибо за подписку! Мы будем держать вас в курсе.');
+                // Очищаем поле ввода
+                document.getElementById('footerSubscribeForm').reset();
+            }, function(error) {
+                console.log('FAILED...', error);
+                alert('Что-то пошло не так. Попробуйте еще раз позже.');
+            });
+    });
+</script>
+ <script>
+        // Добавляем интерактивность кнопкам
+        document.querySelectorAll('.read-more-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const cardTitle = this.closest('.card').querySelector('.card-title').textContent;
+                alert(`Вы хотите прочитать статью: "${cardTitle}"`);
+            });
+        });
+        
+        document.querySelector('.view-all-btn').addEventListener('click', function() {
+            alert('Загрузка всех новостей...');
+        });
+    </script>
+    <script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Обработка кнопок в карточках
+    const cardButtons = document.querySelectorAll('.card-button');
+    const cooperationType = document.getElementById('type');
+    
+    cardButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            const type = this.getAttribute('data-type');
+            cooperationType.value = this.closest('.cooperation-card').querySelector('.card-title').textContent.toLowerCase();
+            
+            // Прокрутка к форме
+            document.querySelector('.cooperation-form').scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+    
+    // Обработка формы
+    const form = document.getElementById('cooperationForm');
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        // Здесь можно добавить отправку данных на сервер
+        const formData = new FormData(form);
+        alert('Заявка отправлена! Мы свяжемся с вами в ближайшее время.');
+        form.reset();
+    });
+});
+</script>
+
+</body>
+</html>

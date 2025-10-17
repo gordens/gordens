@@ -1,0 +1,498 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ body {
+            
+            font-family: "Raleway", sans-serif;
+            font-weight: 400;
+            font-size: 16px;
+            position: relative;
+            min-height: 100vh;
+            /* padding-bottom: 400px; Для футера */
+        }
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: 1600px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.container-big {
+    width: 1800px;
+    max-width: 95%;
+    margin: 0 auto;
+}
+
+        header{
+            padding: 45px 0 35px 0;
+            background-color: #2b2a29;
+        }
+        
+        .heade {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 2000px;
+            max-width: 95%;
+
+        }
+
+
+        header .logo {
+            width: 100%;
+            padding: 0px 30px 0px 65px;
+        }
+
+        header  nav {
+            float: right;
+            width: 60%;
+        }
+
+        header nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        header nav ul li {
+            display: inline-block;
+        }
+
+        header nav ul li a {
+            color: #ffffff;
+            transition: all 0.3s ease;
+        }
+
+        header nav ul li.active::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 3px;
+            background: #ea5e20;
+            border-radius: 10px;
+            position: relative;
+            top: 2px;
+            left: -10px;
+        }
+
+        header nav ul li:not(.active):not(.nav-btn) a:hover {
+            border-bottom: 3px solid #ea5e20;
+            border-radius: 1px;
+        }
+
+        header nav ul li.nav-btn a {
+            background-color: #ea5e20;
+            padding: 9px 17px;
+            border-radius: 30px;
+            border: 2px solid #ea5e20;
+            transition: all 500ms ease;
+            color: #ffffff;
+        }
+
+        header nav ul li.nav-btn a:hover {
+            background: #ffffff;
+            color: #000000;
+        }
+
+        .header-bar-container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #4b4a4a;
+    min-width: 200px;
+    margin: 10px 0 0 0;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    display: block;
+}
+
+.dropdown-menu li {
+    display: block;
+    margin: 0;
+    width: 100%;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 10px 20px;
+    color: #ffffff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border-left: 3px solid transparent;
+    white-space: nowrap;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.dropdown-menu li a:hover {
+    background: rgba(234, 94, 32, 0.1);
+    border-left: 3px solid #ea5e20;
+    padding-left: 25px;
+}
+
+/* Показываем меню при наведении */
+.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    margin-top: 15px;
+}
+
+/* Стрелочка для dropdown */
+.dropdown > a::after {
+    content: '▼';
+    font-size: 10px;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+}
+
+.dropdown:hover > a::after {
+    transform: rotate(180deg);
+}
+
+/* Адаптация для активного состояния */
+.dropdown.active::after {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: #ea5e20;
+    border-radius: 10px;
+    position: relative;
+    top: 2px;
+    left: -10px;
+}
+
+/* Убираем подчеркивание при наведении для dropdown */
+.dropdown:not(.active) a:hover {
+    border-bottom: none !important;
+}
+
+        .header-bar {
+            background: #ea5e20;
+            border-bottom: 2px solid #ea5e20;
+            border-radius: 0 0 10px 10px;
+            padding: 5px 20px;
+            margin: 0 0;
+            width: 100%;
+            position: relative;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-bar-otdel {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .header-bar p {
+            text-align: center;
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+
+        .header-search {
+    float: right;
+
+    margin-left: 30px;
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    padding: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+.search-form:focus-within {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.search-input {
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 8px 15px;
+    width: 200px;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.search-btn {
+    background: #ea5e20;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: white;
+}
+
+.search-btn:hover {
+    background: #d35400;
+    transform: scale(1.05);
+}
+
+.breadcrumbs {
+    padding: 20px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.breadcrumbs a {
+    color: #ea5e20;
+}
+/* Стили для подвала (футера) */
+footer {
+    background: #2b2a29;
+    color: white;
+    padding: 70px 0 30px;
+    width: 100%;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-column h3:after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 3px;
+    background: #ea5e20;
+    border-radius: 2px;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #ccc;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #ea5e20;
+    padding-left: 5px;
+}
+
+.footer-contact p {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.footer-contact i {
+    margin-right: 10px;
+    color: #ea5e20;
+}
+
+.footer-subscribe-form {
+    display: flex;
+    gap: 0;
+    margin-top: 15px;
+    max-width: 300px;
+}
+
+.footer-subscribe-form input {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 1px solid #444;
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+}
+
+.footer-subscribe-form input::placeholder {
+    color: #ccc;
+}
+
+.footer-subscribe-form input:focus {
+    border-color: #ea5e20;
+}
+
+.footer-subscribe-form button {
+    padding: 12px 15px;
+    background: #ea5e20;
+    color: white;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.footer-subscribe-form button:hover {
+    background: #d35400;
+}
+
+.form-notice {
+    font-size: 0.75rem;
+    color: #999;
+    margin-top: 10px;
+    max-width: 300px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Кнопка "Наверх" */
+.scroll-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background: #ea5e20;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.scroll-top.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.scroll-top:hover {
+    background: #d35400;
+    transform: translateY(-5px);
+}
+
+/* Анимации */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.animate-on-scroll.animated {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+
+    
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .about__progress-box {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .header-bar-otdel {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .footer-subscribe-form {
+        max-width: 100%;
+    }
+}
